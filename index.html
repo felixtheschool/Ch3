@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chapter 3</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>Chapter 3</h1>
+    <p>Open the browser console to see any output from <code>script.js</code>.</p>
+
+    <!-- Project Gallery -->
+    <section class="project-gallery">
+      <h2>Project Gallery</h2>
+
+      <!-- Project 1 -->
+      <article class="project">
+        <h3>Weather App</h3>
+        <p class="project-summary">A simple app that shows current weather.</p>
+        <button class="toggle-details">Show Details</button>
+        <div class="project-details" hidden>
+          <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+          <p><strong>What it does:</strong> Fetches weather data and displays it for a city.</p>
+          <p><strong>Status:</strong> In progress</p>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project">
+        <h3>Portfolio Site</h3>
+        <p class="project-summary">Personal portfolio to showcase my work.</p>
+        <button class="toggle-details">Show Details</button>
+        <div class="project-details" hidden>
+          <p><strong>Tech:</strong> HTML, CSS (Flexbox/Grid)</p>
+          <p><strong>What it does:</strong> Lists projects, about section, and contact form.</p>
+          <p><strong>Status:</strong> Complete</p>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project">
+        <h3>Task Tracker</h3>
+        <p class="project-summary">To-do app with priorities.</p>
+        <button class="toggle-details">Show Details</button>
+        <div class="project-details" hidden>
+          <p><strong>Tech:</strong> HTML, CSS, JS (localStorage)</p>
+          <p><strong>What it does:</strong> Add tasks, mark complete, persists in browser.</p>
+          <p><strong>Status:</strong> Planning</p>
+        </div>
+      </article>
+    </section>
+        <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <h2>Contact Me</h2>
+      <p>Have a question or want to work together? Send a message!</p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-control">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+          <small class="error-message" aria-live="polite"></small>
+        </div>
+
+        <div class="form-control">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+          <small class="error-message" aria-live="polite"></small>
+        </div>
+
+        <div class="form-control">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <small class="error-message" aria-live="polite"></small>
+        </div>
+
+        <button type="submit">Send Message</button>
+        <p id="form-success" class="success-message" hidden>
+          ✅ Your message was sent (pretend)!
+        </p>
+      </form>
+    </section>
+
+  </body>
+</html>
